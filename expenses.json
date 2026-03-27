@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "2026-03-27T07:57:40.668032",
+    "category": "rent",
+    "note": "50k",
+    "amount": 48.0
+  },
+  {
+    "id": 2,
+    "date": "2026-03-27T09:12:19.483539",
+    "category": "Groceries",
+    "note": "Bought at wallmart supermarket",
+    "amount": 20.0
+  }
+]
